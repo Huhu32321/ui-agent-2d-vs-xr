@@ -1,0 +1,6 @@
+[
+  { "name": "2d-screenshot", "iface": "2d", "obs": "screenshot", "provider": "qwen", "model": "qwen3.7-plus-2026-05-26" },
+  { "name": "xr-screenshot", "iface": "xr", "obs": "screenshot", "provider": "qwen", "model": "qwen3.7-plus-2026-05-26" },
+  { "name": "2d-controls", "iface": "2d", "obs": "controls", "provider": "qwen", "model": "qwen3.7-plus-2026-05-26" },
+  { "name": "xr-controls", "iface": "xr", "obs": "controls", "provider": "qwen", "model": "qwen3.7-plus-2026-05-26" }
+]

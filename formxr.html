@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google" content="notranslate" />
+    <title>Book a visit (XR)</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #d9dde2; }
+      canvas { display: block; touch-action: none; }
+      #help { position: fixed; left: 10px; bottom: 8px; font: 12px system-ui, sans-serif; color: #3b4148; background: rgba(255,255,255,.7); padding: 4px 8px; border-radius: 6px; }
+      body.agent #help { display: none; }
+    </style>
+  </head>
+  <body translate="no">
+    <div id="help">Drag or arrow keys to look around · click a control</div>
+    <script type="module" src="./src/uixr.ts"></script>
+  </body>
+</html>
