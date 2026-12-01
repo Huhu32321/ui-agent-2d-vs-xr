@@ -96,7 +96,7 @@ function renderResults() {
     }
     fails.append(h("div", { class: "legend" }, ...Object.entries(CODE_NAME).map(([k, v]) => h("span", {}, h("i", { style: `background:${CODE_COLOR[k]}` }), v))));
   }
-  body.replaceChildren(table, note, fails);
+  body.replaceChildren(h("div", { class: "tablewrap" }, table), note, fails);
   $("#modelName").textContent = results.meta.modelVersions.join(", ");
 }
 
