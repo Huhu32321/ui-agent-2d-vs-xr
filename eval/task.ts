@@ -9,20 +9,26 @@
  *   steps      actions taken
  *   misclicks  share of clicks that landed on no enabled control
  *   turns      rotate_view / scroll actions
+ *
+ * Resuming an interrupted run: RESUME=eval/out/<old stamp> npm run eval -- --n 3
+ * Every episode that finished in the old run (its episode.json exists) is copied into the new run
+ * and scored from its log without calling the model; only the missing episodes are run.
  */
-import { writeFile } from "node:fs/promises";
+import { cp, readFile, writeFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { preview, type PreviewServer } from "vite";
 import type { Ask, Case, Condition, EvalOutcome } from "../core/eval/run.ts";
 import type { ProviderId } from "../core/llm/types.ts";
 import type { Iface, Obs } from "../src/agent.ts";
 import type { Booking } from "../src/form.ts";
-import { closeBrowser, runEpisode } from "../src/harness.ts";
+import { closeBrowser, runEpisode, type Episode } from "../src/harness.ts";
 
 const PORT = 5178;
 let server: PreviewServer | null = null;
 let outDir = "";
 const runCount = new Map<string, number>();
+let resumed = 0;
 
 export async function setup(o: { outDir: string }) {
   outDir = join(o.outDir, "episodes");
@@ -30,6 +36,7 @@ export async function setup(o: { outDir: string }) {
 }
 
 export async function teardown() {
+  if (process.env.RESUME) console.log(`\nresumed ${resumed} finished episodes from ${process.env.RESUME}`);
   await closeBrowser();
   await new Promise<void>((r) => server?.httpServer.close(() => r()) ?? r());
 }
@@ -40,20 +47,29 @@ export async function evaluate(raw: Case, cond: Condition, ask: Ask): Promise<Ev
   const run = (runCount.get(key) ?? 0) + 1;
   runCount.set(key, run);
 
-  const ep = await runEpisode({
-    baseUrl: `http://localhost:${PORT}/`,
-    caseId: c.id,
-    task: c.task,
-    target: c.target,
-    iface: cond.iface as Iface,
-    obs: cond.obs as Obs,
-    run,
-    ask,
-    who: { provider: cond.provider as ProviderId, model: cond.model },
-    outDir,
-  });
-  const id = `${c.id}-${ep.iface}-${ep.obs}-r${run}`;
-  await writeFile(join(outDir, id, "episode.json"), JSON.stringify(ep, null, 1));
+  const id = `${c.id}-${cond.iface}-${cond.obs}-r${run}`;
+  const old = process.env.RESUME ? join(process.env.RESUME, "episodes", id) : null;
+  let ep: Episode;
+  const isResumed = !!old && existsSync(join(old, "episode.json"));
+  if (old && isResumed) {
+    await cp(old, join(outDir, id), { recursive: true });
+    ep = JSON.parse(await readFile(join(old, "episode.json"), "utf8")) as Episode;
+    resumed++;
+  } else {
+    ep = await runEpisode({
+      baseUrl: `http://localhost:${PORT}/`,
+      caseId: c.id,
+      task: c.task,
+      target: c.target,
+      iface: cond.iface as Iface,
+      obs: cond.obs as Obs,
+      run,
+      ask,
+      who: { provider: cond.provider as ProviderId, model: cond.model },
+      outDir,
+    });
+    await writeFile(join(outDir, id, "episode.json"), JSON.stringify(ep, null, 1));
+  }
 
   const fields = Object.keys(c.target).length;
   const clicks = ep.steps.filter((s) => s.action?.action === "click");
@@ -67,6 +83,6 @@ export async function evaluate(raw: Case, cond: Condition, ask: Ask): Promise<Ev
       turns: ep.steps.filter((s) => s.action?.action === "rotate_view" || s.action?.action === "scroll").length,
     },
     answer: ep.success ? "success" : `wrong: ${ep.wrongFields.join(" ")}`,
-    extra: { episode: id, saidDone: ep.saidDone },
+    extra: { episode: id, saidDone: ep.saidDone, resumed: isResumed },
   };
 }
