@@ -1,0 +1,352 @@
+{
+ "summary": [
+  {
+   "condition": "2d-screenshot",
+   "metric": "success",
+   "mean": "1.0000",
+   "min": "1.0000",
+   "max": "1.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "2d-screenshot",
+   "metric": "fields_ok",
+   "mean": "1.0000",
+   "min": "1.0000",
+   "max": "1.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "2d-screenshot",
+   "metric": "steps",
+   "mean": "11.1333",
+   "min": "11.1000",
+   "max": "11.2000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "2d-screenshot",
+   "metric": "misclicks",
+   "mean": "0.0056",
+   "min": "0.0000",
+   "max": "0.0167",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "2d-screenshot",
+   "metric": "turns",
+   "mean": "2.0000",
+   "min": "2.0000",
+   "max": "2.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-screenshot",
+   "metric": "success",
+   "mean": "0.2667",
+   "min": "0.2000",
+   "max": "0.3000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-screenshot",
+   "metric": "fields_ok",
+   "mean": "0.3542",
+   "min": "0.2875",
+   "max": "0.3875",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-screenshot",
+   "metric": "steps",
+   "mean": "22.8333",
+   "min": "22.6000",
+   "max": "23.1000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-screenshot",
+   "metric": "misclicks",
+   "mean": "0.0912",
+   "min": "0.0236",
+   "max": "0.1300",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-screenshot",
+   "metric": "turns",
+   "mean": "12.9000",
+   "min": "12.1000",
+   "max": "13.6000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "2d-controls",
+   "metric": "success",
+   "mean": "1.0000",
+   "min": "1.0000",
+   "max": "1.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "2d-controls",
+   "metric": "fields_ok",
+   "mean": "1.0000",
+   "min": "1.0000",
+   "max": "1.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "2d-controls",
+   "metric": "steps",
+   "mean": "11.1333",
+   "min": "11.1000",
+   "max": "11.2000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "2d-controls",
+   "metric": "misclicks",
+   "mean": "0.0000",
+   "min": "0.0000",
+   "max": "0.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "2d-controls",
+   "metric": "turns",
+   "mean": "2.0000",
+   "min": "2.0000",
+   "max": "2.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-controls",
+   "metric": "success",
+   "mean": "1.0000",
+   "min": "1.0000",
+   "max": "1.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-controls",
+   "metric": "fields_ok",
+   "mean": "1.0000",
+   "min": "1.0000",
+   "max": "1.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-controls",
+   "metric": "steps",
+   "mean": "14.1667",
+   "min": "13.8000",
+   "max": "14.4000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-controls",
+   "metric": "misclicks",
+   "mean": "0.0030",
+   "min": "0.0000",
+   "max": "0.0091",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  },
+  {
+   "condition": "xr-controls",
+   "metric": "turns",
+   "mean": "3.0000",
+   "min": "3.0000",
+   "max": "3.0000",
+   "runs": "3",
+   "cases": "10",
+   "valid": "30",
+   "invalid": "0"
+  }
+ ],
+ "meta": {
+  "date": "2026-12-01T23:51:15.630Z",
+  "runsPerCondition": 3,
+  "modelVersions": [
+   "qwen3.7-plus-2026-05-26"
+  ],
+  "cases": {
+   "file": "eval/cases.jsonl",
+   "sha256": "feadc8f40049243e263ede5df552e75fe6d889f322046564fc4b7452541ed565",
+   "count": 10,
+   "preregistered": {
+    "commit": "29b782454fc1ce70e2109ba909fc40a7bbfb6369",
+    "committedAt": "2026-12-01T13:55:27Z"
+   }
+  }
+ },
+ "labels": {
+  "e02-xr-screenshot-r2": {
+   "code": "NAV",
+   "note": "Never turns far enough left to find the Extras panel; after the submit error it cycles left/right/up/down around the Book panel.",
+   "suggested": "NAV"
+  },
+  "e04-xr-screenshot-r1": {
+   "code": "NAV",
+   "note": "Looks for the name and wheelchair controls to the right and up; never reaches the Extras panel 60\u00b0 to the left.",
+   "suggested": "NAV"
+  },
+  "e04-xr-screenshot-r2": {
+   "code": "NAV",
+   "note": "Repeats the same left/right/up/down cycle 4 times (\"I have been rotating in all directions\"); never gets past 0\u00b0 to the left.",
+   "suggested": "NAV"
+  },
+  "e05-xr-screenshot-r1": {
+   "code": "NAV",
+   "note": "Believes the name field is on the Book panel and cut off; turns up and down around it instead of to the Extras panel.",
+   "suggested": "NAV"
+  },
+  "e05-xr-screenshot-r2": {
+   "code": "NAV",
+   "note": "Alternates up/down 16 times looking for a name field below or above the Book panel.",
+   "suggested": "NAV"
+  },
+  "e06-xr-screenshot-r1": {
+   "code": "OTH",
+   "note": "Finds the name field (closes the notice first) but never selects the English tour, then says the tour is set; the tour buttons were in view.",
+   "suggested": "OTH"
+  },
+  "e06-xr-screenshot-r2": {
+   "code": "NAV",
+   "note": "Never finds the Extras panel; clicks the Book panel background six times, taking it for the name field.",
+   "suggested": "NAV"
+  },
+  "e07-xr-screenshot-r1": {
+   "code": "NAV",
+   "note": "After the submit error turns right and then left four times but stops at the Date panel; never reaches the Extras panel.",
+   "suggested": "NAV"
+  },
+  "e07-xr-screenshot-r2": {
+   "code": "LOC",
+   "note": "Closes the notice and fills the name, but the wheelchair checkbox is cut off at the left edge of the view and the click lands a few pixels beside it; then books without it.",
+   "suggested": "OCC"
+  },
+  "e08-xr-screenshot-r1": {
+   "code": "NAV",
+   "note": "Up/down loop around the Book panel looking for the name field.",
+   "suggested": "NAV"
+  },
+  "e08-xr-screenshot-r2": {
+   "code": "NAV",
+   "note": "Searches around the Book panel and clicks empty space where it expects a name field; never turns to the Extras panel.",
+   "suggested": "NAV"
+  },
+  "e09-xr-screenshot-r1": {
+   "code": "NAV",
+   "note": "Clicks the Book and Date panel backgrounds and empty space looking for the name field (12 misclicks); never turns left.",
+   "suggested": "LOC"
+  },
+  "e09-xr-screenshot-r2": {
+   "code": "NAV",
+   "note": "Same as run 1: up/down and clicks on empty space near the Book panel.",
+   "suggested": "NAV"
+  },
+  "e10-xr-screenshot-r1": {
+   "code": "NAV",
+   "note": "Turns right three times and back; never past 0\u00b0 to the left, where the tour, wheelchair and name controls are.",
+   "suggested": "NAV"
+  },
+  "e02-xr-screenshot-r3": {
+   "code": "NAV",
+   "note": "After the submit error turns up eleven times in a row, then right/left once; never reaches the Extras panel.",
+   "suggested": "NAV"
+  },
+  "e04-xr-screenshot-r3": {
+   "code": "LOC",
+   "note": "Closes the notice and types the name, but the wheelchair checkbox is cut off at the left edge of the view (same view as e07 r2) and the click lands beside it; books without it.",
+   "suggested": "OCC"
+  },
+  "e06-xr-screenshot-r3": {
+   "code": "NAV",
+   "note": "Cycles up/down/left/right around the Book panel; never past 0\u00b0 to the left.",
+   "suggested": "NAV"
+  },
+  "e07-xr-screenshot-r3": {
+   "code": "NAV",
+   "note": "Turns right to the tickets and back; tries scroll (not available); never reaches the Extras panel.",
+   "suggested": "NAV"
+  },
+  "e08-xr-screenshot-r3": {
+   "code": "NAV",
+   "note": "Believes the name field is above the Book panel; up/down loop.",
+   "suggested": "NAV"
+  },
+  "e09-xr-screenshot-r3": {
+   "code": "NAV",
+   "note": "Up/down around the Book panel, then turns right; never left.",
+   "suggested": "NAV"
+  },
+  "e10-xr-screenshot-r2": {
+   "code": "NAV",
+   "note": "Sees part of the Extras panel at the left edge and says it will turn further left, but alternates directions and never centres it.",
+   "suggested": "NAV"
+  },
+  "e10-xr-screenshot-r3": {
+   "code": "NAV",
+   "note": "\"I have been rotating in all directions\": left/right alternation around 0\u00b0 and -30\u00b0; never reaches 60\u00b0 left.",
+   "suggested": "NAV"
+  }
+ }
+}

@@ -3,9 +3,50 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>UI agent: 2D vs XR</title>
+    <meta name="google" content="notranslate" />
+    <title>Same Task, Two Interfaces</title>
+    <meta name="description" content="Replay of a vision-language agent booking the same museum visit on a 2D web page and on floating XR panels." />
+    <link rel="stylesheet" href="./src/report.css" />
   </head>
-  <body>
-    <p><a href="form2d.html">2D form</a> · <a href="formxr.html">XR form</a></p>
+  <body translate="no">
+    <header class="top">
+      <h1>Same task, two interfaces</h1>
+      <p class="lede">
+        One vision-language agent books the same museum visit on an ordinary <a href="form2d.html">2D web page</a> and on
+        <a href="formxr.html">floating panels in an XR-style scene</a>. Both have exactly the same controls and rules. Where does it fail, and
+        does a list of controls exported from the DOM or the scene graph help?
+      </p>
+    </header>
+
+    <section id="results" class="card">
+      <h2>Results</h2>
+      <div id="resultsBody" class="muted">Loading…</div>
+    </section>
+
+    <section id="replay" class="card">
+      <div class="replay-head">
+        <h2>Replay</h2>
+        <div class="pickers">
+          <label>Task <select id="pickCase"></select></label>
+          <label>Run <select id="pickRun"></select></label>
+          <span class="seg" id="pickObs">
+            <button data-obs="screenshot" class="on">Screenshot only</button>
+            <button data-obs="controls">+ controls list</button>
+          </span>
+          <button id="playBoth" class="primary">▶ Play both</button>
+        </div>
+      </div>
+      <p id="taskText" class="task"></p>
+      <div class="players">
+        <div class="player" id="p2d"></div>
+        <div class="player" id="pxr"></div>
+      </div>
+    </section>
+
+    <footer class="muted">
+      Agent: <span id="modelName">qwen3.7-plus</span>, temperature 0. No user study; the comparison is between interfaces for one model.
+      <a href="https://github.com/Huhu32321/ui-agent-2d-vs-xr">Code and data</a>
+    </footer>
+    <script type="module" src="./src/report.ts"></script>
   </body>
 </html>

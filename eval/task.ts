@@ -13,6 +13,9 @@
  * Resuming an interrupted run: RESUME=eval/out/<old stamp> npm run eval -- --n 3
  * Every episode that finished in the old run (its episode.json exists) is copied into the new run
  * and scored from its log without calling the model; only the missing episodes are run.
+ * RESUME_SKIP=<regex>: finished episodes with a step error matching it are run again instead
+ * (used once: RESUME_SKIP=Arrearage, for episodes where the provider refused every request because
+ * the account was briefly in arrears; see README).
  */
 import { cp, readFile, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -29,6 +32,7 @@ let server: PreviewServer | null = null;
 let outDir = "";
 const runCount = new Map<string, number>();
 let resumed = 0;
+let rerun = 0;
 
 export async function setup(o: { outDir: string }) {
   outDir = join(o.outDir, "episodes");
@@ -36,7 +40,7 @@ export async function setup(o: { outDir: string }) {
 }
 
 export async function teardown() {
-  if (process.env.RESUME) console.log(`\nresumed ${resumed} finished episodes from ${process.env.RESUME}`);
+  if (process.env.RESUME) console.log(`\nresumed ${resumed} finished episodes from ${process.env.RESUME}; ran ${rerun} again (RESUME_SKIP)`);
   await closeBrowser();
   await new Promise<void>((r) => server?.httpServer.close(() => r()) ?? r());
 }
@@ -50,10 +54,13 @@ export async function evaluate(raw: Case, cond: Condition, ask: Ask): Promise<Ev
   const id = `${c.id}-${cond.iface}-${cond.obs}-r${run}`;
   const old = process.env.RESUME ? join(process.env.RESUME, "episodes", id) : null;
   let ep: Episode;
-  const isResumed = !!old && existsSync(join(old, "episode.json"));
+  const skip = process.env.RESUME_SKIP ? new RegExp(process.env.RESUME_SKIP) : null;
+  const oldEp = old && existsSync(join(old, "episode.json")) ? (JSON.parse(await readFile(join(old, "episode.json"), "utf8")) as Episode) : null;
+  const isResumed = !!oldEp && !(skip && oldEp.steps.some((s) => skip.test(s.error ?? "")));
+  if (oldEp && !isResumed) rerun++;
   if (old && isResumed) {
     await cp(old, join(outDir, id), { recursive: true });
-    ep = JSON.parse(await readFile(join(old, "episode.json"), "utf8")) as Episode;
+    ep = oldEp!;
     resumed++;
   } else {
     ep = await runEpisode({

@@ -1,0 +1,166 @@
+{
+ "e01-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e02-xr-controls-r1": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e02-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e02-xr-screenshot-r2": {
+  "code": "NAV",
+  "why": "18 turns/scrolls, 25 steps"
+ },
+ "e02-xr-screenshot-r3": {
+  "code": "NAV",
+  "why": "18 turns/scrolls, 25 steps"
+ },
+ "e03-xr-controls-r1": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e03-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e04-xr-controls-r1": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e04-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e04-xr-screenshot-r1": {
+  "code": "NAV",
+  "why": "21 turns/scrolls, 25 steps"
+ },
+ "e04-xr-screenshot-r2": {
+  "code": "NAV",
+  "why": "21 turns/scrolls, 25 steps"
+ },
+ "e04-xr-screenshot-r3": {
+  "code": "OCC",
+  "why": "0 clicks on the notice card; wrong: wheelchair"
+ },
+ "e05-xr-controls-r1": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e05-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e05-xr-screenshot-r1": {
+  "code": "NAV",
+  "why": "19 turns/scrolls, 25 steps"
+ },
+ "e05-xr-screenshot-r2": {
+  "code": "NAV",
+  "why": "19 turns/scrolls, 25 steps"
+ },
+ "e06-xr-controls-r1": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e06-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e06-xr-screenshot-r1": {
+  "code": "OTH",
+  "why": "wrong: tour; said done: true"
+ },
+ "e06-xr-screenshot-r2": {
+  "code": "NAV",
+  "why": "11 turns/scrolls, 25 steps"
+ },
+ "e06-xr-screenshot-r3": {
+  "code": "NAV",
+  "why": "17 turns/scrolls, 25 steps"
+ },
+ "e07-xr-controls-r1": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e07-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e07-xr-screenshot-r1": {
+  "code": "NAV",
+  "why": "18 turns/scrolls, 25 steps"
+ },
+ "e07-xr-screenshot-r2": {
+  "code": "OCC",
+  "why": "0 clicks on the notice card; wrong: wheelchair"
+ },
+ "e07-xr-screenshot-r3": {
+  "code": "NAV",
+  "why": "19 turns/scrolls, 25 steps"
+ },
+ "e08-xr-controls-r1": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e08-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e08-xr-screenshot-r1": {
+  "code": "NAV",
+  "why": "17 turns/scrolls, 25 steps"
+ },
+ "e08-xr-screenshot-r2": {
+  "code": "NAV",
+  "why": "13 turns/scrolls, 25 steps"
+ },
+ "e08-xr-screenshot-r3": {
+  "code": "NAV",
+  "why": "17 turns/scrolls, 25 steps"
+ },
+ "e09-xr-controls-r1": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e09-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e09-xr-screenshot-r1": {
+  "code": "LOC",
+  "why": "14 of 20 clicks hit no enabled control"
+ },
+ "e09-xr-screenshot-r2": {
+  "code": "NAV",
+  "why": "12 turns/scrolls, 25 steps"
+ },
+ "e09-xr-screenshot-r3": {
+  "code": "NAV",
+  "why": "17 turns/scrolls, 25 steps"
+ },
+ "e10-xr-controls-r1": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e10-xr-controls-r2": {
+  "code": "OTH",
+  "why": "wrong: not submitted; said done: false"
+ },
+ "e10-xr-screenshot-r1": {
+  "code": "NAV",
+  "why": "15 turns/scrolls, 25 steps"
+ },
+ "e10-xr-screenshot-r2": {
+  "code": "NAV",
+  "why": "20 turns/scrolls, 25 steps"
+ },
+ "e10-xr-screenshot-r3": {
+  "code": "NAV",
+  "why": "20 turns/scrolls, 25 steps"
+ }
+}

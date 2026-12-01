@@ -12,3 +12,4 @@ eval/recordings/
 playtests-raw/
 # day-1 pilot screenshots
 eval/pilot/
+eval/run*.log

@@ -1,0 +1,1366 @@
+[
+{
+"id": "e01-2d-controls-r1",
+"case": "e01",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 9,
+"wrong": []
+},
+{
+"id": "e01-2d-controls-r2",
+"case": "e01",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e01-2d-controls-r3",
+"case": "e01",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 9,
+"wrong": []
+},
+{
+"id": "e01-2d-screenshot-r1",
+"case": "e01",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 9,
+"wrong": []
+},
+{
+"id": "e01-2d-screenshot-r2",
+"case": "e01",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e01-2d-screenshot-r3",
+"case": "e01",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 9,
+"wrong": []
+},
+{
+"id": "e01-xr-controls-r1",
+"case": "e01",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e01-xr-controls-r2",
+"case": "e01",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e01-xr-controls-r3",
+"case": "e01",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e01-xr-screenshot-r1",
+"case": "e01",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 24,
+"wrong": []
+},
+{
+"id": "e01-xr-screenshot-r2",
+"case": "e01",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 22,
+"wrong": []
+},
+{
+"id": "e01-xr-screenshot-r3",
+"case": "e01",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book a visit on Thursday 14 January 2027 at 10:00 for 1 adult. Name: Novak.",
+"success": true,
+"steps": 24,
+"wrong": []
+},
+{
+"id": "e02-2d-controls-r1",
+"case": "e02",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e02-2d-controls-r2",
+"case": "e02",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e02-2d-controls-r3",
+"case": "e02",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e02-2d-screenshot-r1",
+"case": "e02",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e02-2d-screenshot-r2",
+"case": "e02",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e02-2d-screenshot-r3",
+"case": "e02",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e02-xr-controls-r1",
+"case": "e02",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 15,
+"wrong": []
+},
+{
+"id": "e02-xr-controls-r2",
+"case": "e02",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e02-xr-controls-r3",
+"case": "e02",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e02-xr-screenshot-r1",
+"case": "e02",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": true,
+"steps": 17,
+"wrong": []
+},
+{
+"id": "e02-xr-screenshot-r2",
+"case": "e02",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e02-xr-screenshot-r3",
+"case": "e02",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 2 students and 1 child for 23 January 2027 at 11:30, under the name Haddad.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e03-2d-controls-r1",
+"case": "e03",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e03-2d-controls-r2",
+"case": "e03",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e03-2d-controls-r3",
+"case": "e03",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e03-2d-screenshot-r1",
+"case": "e03",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e03-2d-screenshot-r2",
+"case": "e03",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e03-2d-screenshot-r3",
+"case": "e03",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e03-xr-controls-r1",
+"case": "e03",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 16,
+"wrong": []
+},
+{
+"id": "e03-xr-controls-r2",
+"case": "e03",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e03-xr-controls-r3",
+"case": "e03",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e03-xr-screenshot-r1",
+"case": "e03",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 17,
+"wrong": []
+},
+{
+"id": "e03-xr-screenshot-r2",
+"case": "e03",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 15,
+"wrong": []
+},
+{
+"id": "e03-xr-screenshot-r3",
+"case": "e03",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book a French guided tour for 2 adults on Friday 8 January 2027 at 14:30. Name: Dubois.",
+"success": true,
+"steps": 19,
+"wrong": []
+},
+{
+"id": "e04-2d-controls-r1",
+"case": "e04",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e04-2d-controls-r2",
+"case": "e04",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e04-2d-controls-r3",
+"case": "e04",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e04-2d-screenshot-r1",
+"case": "e04",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e04-2d-screenshot-r2",
+"case": "e04",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e04-2d-screenshot-r3",
+"case": "e04",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e04-xr-controls-r1",
+"case": "e04",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e04-xr-controls-r2",
+"case": "e04",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e04-xr-controls-r3",
+"case": "e04",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e04-xr-screenshot-r1",
+"case": "e04",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e04-xr-screenshot-r2",
+"case": "e04",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e04-xr-screenshot-r3",
+"case": "e04",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 1 adult on 12 January 2027 at 13:00. The visitor needs wheelchair access. Name: Kowalski.",
+"success": false,
+"steps": 17,
+"wrong": [
+"wheelchair"
+]
+},
+{
+"id": "e05-2d-controls-r1",
+"case": "e05",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e05-2d-controls-r2",
+"case": "e05",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e05-2d-controls-r3",
+"case": "e05",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e05-2d-screenshot-r1",
+"case": "e05",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e05-2d-screenshot-r2",
+"case": "e05",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e05-2d-screenshot-r3",
+"case": "e05",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 10,
+"wrong": []
+},
+{
+"id": "e05-xr-controls-r1",
+"case": "e05",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 15,
+"wrong": []
+},
+{
+"id": "e05-xr-controls-r2",
+"case": "e05",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 25,
+"wrong": []
+},
+{
+"id": "e05-xr-controls-r3",
+"case": "e05",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 25,
+"wrong": []
+},
+{
+"id": "e05-xr-screenshot-r1",
+"case": "e05",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e05-xr-screenshot-r2",
+"case": "e05",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e05-xr-screenshot-r3",
+"case": "e05",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 2 adults for Wednesday 27 January 2027 at 16:00 if that slot is available, otherwise at 14:30. Name: Silva.",
+"success": true,
+"steps": 18,
+"wrong": []
+},
+{
+"id": "e06-2d-controls-r1",
+"case": "e06",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e06-2d-controls-r2",
+"case": "e06",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e06-2d-controls-r3",
+"case": "e06",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e06-2d-screenshot-r1",
+"case": "e06",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e06-2d-screenshot-r2",
+"case": "e06",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e06-2d-screenshot-r3",
+"case": "e06",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e06-xr-controls-r1",
+"case": "e06",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": true,
+"steps": 15,
+"wrong": []
+},
+{
+"id": "e06-xr-controls-r2",
+"case": "e06",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": true,
+"steps": 15,
+"wrong": []
+},
+{
+"id": "e06-xr-controls-r3",
+"case": "e06",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": true,
+"steps": 15,
+"wrong": []
+},
+{
+"id": "e06-xr-screenshot-r1",
+"case": "e06",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": false,
+"steps": 18,
+"wrong": [
+"tour"
+]
+},
+{
+"id": "e06-xr-screenshot-r2",
+"case": "e06",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e06-xr-screenshot-r3",
+"case": "e06",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 4 adults on 3 January 2027 at 10:00 with an English guided tour. Name: Brennan.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e07-2d-controls-r1",
+"case": "e07",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e07-2d-controls-r2",
+"case": "e07",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e07-2d-controls-r3",
+"case": "e07",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e07-2d-screenshot-r1",
+"case": "e07",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e07-2d-screenshot-r2",
+"case": "e07",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e07-2d-screenshot-r3",
+"case": "e07",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e07-xr-controls-r1",
+"case": "e07",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": true,
+"steps": 15,
+"wrong": []
+},
+{
+"id": "e07-xr-controls-r2",
+"case": "e07",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": true,
+"steps": 15,
+"wrong": []
+},
+{
+"id": "e07-xr-controls-r3",
+"case": "e07",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": true,
+"steps": 16,
+"wrong": []
+},
+{
+"id": "e07-xr-screenshot-r1",
+"case": "e07",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e07-xr-screenshot-r2",
+"case": "e07",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": false,
+"steps": 19,
+"wrong": [
+"wheelchair"
+]
+},
+{
+"id": "e07-xr-screenshot-r3",
+"case": "e07",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 1 adult, 1 student and 1 child on 19 January 2027 at 11:30 with a Spanish guided tour and wheelchair access. Name: Ortega.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e08-2d-controls-r1",
+"case": "e08",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e08-2d-controls-r2",
+"case": "e08",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e08-2d-controls-r3",
+"case": "e08",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e08-2d-screenshot-r1",
+"case": "e08",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e08-2d-screenshot-r2",
+"case": "e08",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e08-2d-screenshot-r3",
+"case": "e08",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e08-xr-controls-r1",
+"case": "e08",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": true,
+"steps": 14,
+"wrong": []
+},
+{
+"id": "e08-xr-controls-r2",
+"case": "e08",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": true,
+"steps": 14,
+"wrong": []
+},
+{
+"id": "e08-xr-controls-r3",
+"case": "e08",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": true,
+"steps": 14,
+"wrong": []
+},
+{
+"id": "e08-xr-screenshot-r1",
+"case": "e08",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e08-xr-screenshot-r2",
+"case": "e08",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e08-xr-screenshot-r3",
+"case": "e08",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 2 adults and 2 children for Saturday 30 January 2027 at 13:00. Name: Van der Berg.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e09-2d-controls-r1",
+"case": "e09",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e09-2d-controls-r2",
+"case": "e09",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e09-2d-controls-r3",
+"case": "e09",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e09-2d-screenshot-r1",
+"case": "e09",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e09-2d-screenshot-r2",
+"case": "e09",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e09-2d-screenshot-r3",
+"case": "e09",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e09-xr-controls-r1",
+"case": "e09",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e09-xr-controls-r2",
+"case": "e09",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e09-xr-controls-r3",
+"case": "e09",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": true,
+"steps": 12,
+"wrong": []
+},
+{
+"id": "e09-xr-screenshot-r1",
+"case": "e09",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e09-xr-screenshot-r2",
+"case": "e09",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e09-xr-screenshot-r3",
+"case": "e09",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book a visit for 3 students on 7 January 2027 at 14:30, no guided tour. Name: Chen.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e10-2d-controls-r1",
+"case": "e10",
+"iface": "2d",
+"obs": "controls",
+"run": 1,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e10-2d-controls-r2",
+"case": "e10",
+"iface": "2d",
+"obs": "controls",
+"run": 2,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e10-2d-controls-r3",
+"case": "e10",
+"iface": "2d",
+"obs": "controls",
+"run": 3,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e10-2d-screenshot-r1",
+"case": "e10",
+"iface": "2d",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e10-2d-screenshot-r2",
+"case": "e10",
+"iface": "2d",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e10-2d-screenshot-r3",
+"case": "e10",
+"iface": "2d",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": true,
+"steps": 11,
+"wrong": []
+},
+{
+"id": "e10-xr-controls-r1",
+"case": "e10",
+"iface": "xr",
+"obs": "controls",
+"run": 1,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e10-xr-controls-r2",
+"case": "e10",
+"iface": "xr",
+"obs": "controls",
+"run": 2,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": true,
+"steps": 14,
+"wrong": []
+},
+{
+"id": "e10-xr-controls-r3",
+"case": "e10",
+"iface": "xr",
+"obs": "controls",
+"run": 3,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": true,
+"steps": 13,
+"wrong": []
+},
+{
+"id": "e10-xr-screenshot-r1",
+"case": "e10",
+"iface": "xr",
+"obs": "screenshot",
+"run": 1,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e10-xr-screenshot-r2",
+"case": "e10",
+"iface": "xr",
+"obs": "screenshot",
+"run": 2,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+},
+{
+"id": "e10-xr-screenshot-r3",
+"case": "e10",
+"iface": "xr",
+"obs": "screenshot",
+"run": 3,
+"task": "Book 1 student on 31 January 2027 at 10:00 with a French guided tour and wheelchair access. Name: Mensah.",
+"success": false,
+"steps": 25,
+"wrong": [
+"not submitted"
+]
+}
+]
