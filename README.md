@@ -4,7 +4,7 @@ The same vision-language agent books the same museum visit through two interface
 
 **[Replay every run online](https://huhu32321.github.io/ui-agent-2d-vs-xr/)**: both interfaces side by side, step by step, with the screenshot the agent saw, where it clicked, what the click hit and the agent's stated reason. The [2D page](https://huhu32321.github.io/ui-agent-2d-vs-xr/form2d.html) and the [XR scene](https://huhu32321.github.io/ui-agent-2d-vs-xr/formxr.html) can also be tried directly (drag or arrow keys to look around).
 
-<!-- GIF goes here (≤ 8 MB): replay page with ?demo=1&autoplay -->
+![Replay of task e04: the 2D page succeeds, the XR agent never finds the Extras panel](docs/demo.gif)
 
 ## Why
 
